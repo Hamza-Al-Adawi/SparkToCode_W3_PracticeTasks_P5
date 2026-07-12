@@ -4,6 +4,7 @@
     {
         static void Main(string[] args)
         {
+
             List<string> tasks = new List<string>();
 
             for (int i = 1; i <= 5; i++)
@@ -20,6 +21,7 @@
                 Console.WriteLine($"{number}. {task}");
                 number++;
             }
+
         }
     }
 }
